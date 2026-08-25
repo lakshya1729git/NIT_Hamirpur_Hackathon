@@ -9,9 +9,9 @@
 #define WIFI_PASSWORD "nith@123"
 
 // ---------- Firebase ----------
-#define API_KEY "AIzaSyAari4Vnpyo1DjEgSFz5Z9UYT8yWSRfIAY"
-#define DATABASE_URL "https://urban-pulse-pavements-default-rtdb.asia-southeast1.firebasedatabase.app/"
-#define DATABASE_SECRET "lGaxG6yuGN7gOdQkK6wMvnLdBvZEBKxR20iZYKBx"
+#define API_KEY ""
+#define DATABASE_URL ""
+#define DATABASE_SECRET ""
 
 FirebaseData fbdo;
 FirebaseAuth auth;
